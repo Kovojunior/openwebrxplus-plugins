@@ -485,7 +485,7 @@
 
         panel = Plugins.addWindow(ID, "IQ Recorder", layout);
         if (!panel) return false;
-        button = Plugins.addButton(ID, "IQ REC", toggle);
+        button = Plugins.addButton(ID, "IQ", toggle);
         enableKeyboard(button);
         button.title = "Record IQ samples";
         button.setAttribute("aria-controls", panel.id);

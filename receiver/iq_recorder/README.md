@@ -2,6 +2,8 @@
 
 Record a slice of the RF spectrum centered on the tuned frequency in OpenWebRX+. Export an IQ WAV for the SDR# Baseband File Player or a SigMF pair for offline analysis. The plugin uses the existing receiver stream and was tested with OpenWebRX+ 1.2.133.
 
+![IQ Recorder showing a finished capture and its export controls](screenshot.webp)
+
 ## Install
 
 Copy the entire `iq_recorder` folder into your OpenWebRX+ `plugins/receiver/` directory. Add this line inside the async block in `receiver/init.js`, then reload the receiver page.
@@ -14,7 +16,7 @@ await Plugins.load('iq_recorder');
 
 | Control | What it does |
 | --- | --- |
-| **IQ REC** | Opens the recorder window. |
+| **IQ** | Opens the recorder window. |
 | **Switch to IQ** | Switches the current receiver session to IQ mode so recording can start. |
 | **Bandwidth (kHz)** | Sets the requested total width, centered on the tuned frequency. The default 40 kHz means ±20 kHz. The actual width may be reduced near a profile edge or at a lower stream rate. |
 | **Start** | Applies the centered filter and starts capturing IQ samples in the browser. |
